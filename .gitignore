@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# VS Code / IDEs
+.vscode/
+.idea/
+
+# Large files/Datasets/Models
+*dataset*
+/datasets/
+/data/
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+*.h5
+*.keras
+*.pb
+*.onnx
+weights/
+saved_models/
